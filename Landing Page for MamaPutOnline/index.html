@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MamaPutOnline</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Sticky Navbar -->
+  <nav class="fixed top-0 w-full bg-red-900 text-white shadow-md z-50">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+      <!-- Logo -->
+      <h1 class="text-2xl font-bold">MamaPutOnline</h1>
+      <!-- Menu -->
+      <ul class="flex space-x-6">
+        <li><a href="#products" class="hover:text-yellow-400">Products</a></li>
+        <li><a href="#services" class="hover:text-yellow-400">Services</a></li>
+        <li><a href="#customer" class="hover:text-yellow-400">Customer Service</a></li>
+        <li><a href="#contact" class="hover:text-yellow-400">Contact Us</a></li>
+      </ul>
+      <!-- Search -->
+      <input type="text" placeholder="Search..." class="px-3 py-1 rounded text-black">
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="pt-24 h-[30vh] w-full flex">
+    <!-- Left side: Image -->
+    <div class="w-1/2 bg-cover bg-center" style="background-image: url('egusi-soup.jpg');">
+      <!-- Replace with steaming Nigerian dish image -->
+    </div>
+    <!-- Right side: Text + CTA -->
+    <div class="w-1/2 flex flex-col justify-center items-center bg-yellow-50">
+      <h2 class="text-4xl font-bold mb-4 text-red-900">Don’t Miss Out!</h2>
+      <p class="text-lg mb-6">Order steaming Nigerian meals online today.</p>
+      <a href="#products" class="bg-red-900 text-white px-6 py-2 rounded shadow hover:bg-red-700">
+        Shop Now
+      </a>
+    </div>
+  </section>
+
+  <!-- Main Section -->
+  <section id="products" class="max-w-7xl mx-auto px-4 py-12 flex">
+    <!-- Side Panel -->
+    <aside class="w-1/4 pr-6">
+      <h3 class="text-xl font-bold mb-4">Categories</h3>
+      <ul class="space-y-2">
+        <li><a href="#soups" class="text-red-900 hover:underline">Soups</a></li>
+        <li><a href="#rice" class="text-red-900 hover:underline">Rice Dishes</a></li>
+        <li><a href="#porridge" class="text-red-900 hover:underline">Porridge</a></li>
+        <li><a href="#snacks" class="text-red-900 hover:underline">Snacks</a></li>
+        <li><a href="#meat" class="text-red-900 hover:underline">Meat & Extras</a></li>
+      </ul>
+    </aside>
+
+    <!-- Product Cards -->
+    <div class="w-3/4 grid grid-cols-4 gap-6">
+      <!-- Example Product Card -->
+      <div class="bg-white shadow-md rounded-lg p-4">
+        <img src="./Jellof Rice.png" alt="Jollof Rice" class="rounded mb-3">
+        <h4 class="font-bold text-lg">Jollof Rice</h4>
+        <p>Quantity: 1 plate</p>
+        <p>Price: ₦1500</p>
+        <p class="text-green-600">Discount: 10%</p>
+      </div>
+
+      <div class="bg-white shadow-md rounded-lg p-4">
+        <img src="./Egusi soup.png" alt="Egusi Soup" class="rounded mb-3">
+        <h4 class="font-bold text-lg">Egusi Soup</h4>
+        <p>Quantity: 1 bowl</p>
+        <p>Price: ₦2000</p>
+        <p class="text-green-600">Discount: 5%</p>
+      </div>
+
+      <div class="bg-white shadow-md rounded-lg p-4">
+        <img src="./Fired plantain.png" alt="Fried Plantain" class="rounded mb-3">
+        <h4 class="font-bold text-lg">Fried Plantain</h4>
+        <p>Quantity: 1 portion</p>
+        <p>Price: ₦800</p>
+        <p class="text-green-600">Discount: 15%</p>
+      </div>
+
+      <div class="bg-white shadow-md rounded-lg p-4">
+        <img src="./Nkwobi.png" alt="Nkwobi" class="rounded mb-3">
+        <h4 class="font-bold text-lg">Nkwobi</h4>
+        <p>Quantity: 1 bowl</p>
+        <p>Price: ₦2500</p>
+        <p class="text-green-600">Discount: 10%</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sticky Footer -->
+  <footer id="contact" class="fixed bottom-0 w-full bg-red-900 text-white py-4">
+    <div class="max-w-7xl mx-auto text-center space-x-4">
+      <a href="#" class="hover:text-yellow-400">Facebook</a>
+      <a href="#" class="hover:text-yellow-400">Instagram</a>
+      <a href="#" class="hover:text-yellow-400">Twitter</a>
+      <a href="#" class="hover:text-yellow-400">WhatsApp</a>
+      <p class="text-sm mt-2">&copy; 2026 MamaPutOnline. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
